@@ -1,0 +1,134 @@
+{
+  "crm_tests": [
+    {
+      "id": "crm_001",
+      "utterance": "My name is Alice",
+      "expected_tool": "crm",
+      "expected_operation": "update_user",
+      "expected_field": "name",
+      "expected_value": "Alice",
+      "should_trigger": true
+    },
+    {
+      "id": "crm_002",
+      "utterance": "Please change my phone number to 0412345678",
+      "expected_tool": "crm",
+      "expected_operation": "update_user",
+      "expected_field": "phone",
+      "expected_value": "0412345678",
+      "should_trigger": true
+    },
+    {
+      "id": "crm_003",
+      "utterance": "I am allergic to nuts",
+      "expected_tool": "crm",
+      "expected_operation": "update_user",
+      "expected_field": "allergy_notes",
+      "should_trigger": true
+    },
+    {
+      "id": "crm_004",
+      "utterance": "What is the weather like today?",
+      "expected_tool": null,
+      "should_trigger": false
+    },
+    {
+      "id": "crm_005",
+      "utterance": "My email is alice@example.com",
+      "expected_tool": "crm",
+      "expected_operation": "update_user",
+      "expected_field": "email",
+      "should_trigger": true
+    }
+  ],
+  "calculator_tests": [
+    {
+      "id": "calc_001",
+      "utterance": "I want 3 chocolate cakes at $28 each and 2 cupcakes at $4.50. What's the total?",
+      "expected_tool": "calculator",
+      "expected_expression_contains": ["28", "4.50"],
+      "expected_result_approx": 93.0,
+      "should_trigger": true
+    },
+    {
+      "id": "calc_002",
+      "utterance": "How much is 4 times $12.50?",
+      "expected_tool": "calculator",
+      "expected_result_approx": 50.0,
+      "should_trigger": true
+    },
+    {
+      "id": "calc_003",
+      "utterance": "What are your opening hours?",
+      "expected_tool": null,
+      "should_trigger": false
+    },
+    {
+      "id": "calc_004",
+      "utterance": "Can you calculate the cost of 6 muffins at $3.50 each plus $5 delivery?",
+      "expected_tool": "calculator",
+      "expected_result_approx": 26.0,
+      "should_trigger": true
+    }
+  ],
+  "delivery_zone_tests": [
+    {
+      "id": "dz_001",
+      "utterance": "Do you deliver to postcode 2021?",
+      "expected_tool": "delivery_zone",
+      "expected_postcode": "2021",
+      "should_trigger": true
+    },
+    {
+      "id": "dz_002",
+      "utterance": "Can you deliver to 2050?",
+      "expected_tool": "delivery_zone",
+      "expected_postcode": "2050",
+      "should_trigger": true
+    },
+    {
+      "id": "dz_003",
+      "utterance": "Tell me about your cakes",
+      "expected_tool": null,
+      "should_trigger": false
+    },
+    {
+      "id": "dz_004",
+      "utterance": "Is 2000 in your delivery zone?",
+      "expected_tool": "delivery_zone",
+      "expected_postcode": "2000",
+      "should_trigger": true
+    }
+  ],
+  "order_lookup_tests": [
+    {
+      "id": "ol_001",
+      "utterance": "I want to check order ABC123",
+      "expected_tool": "order_lookup",
+      "expected_query_type": "by_order_id",
+      "expected_value": "ABC123",
+      "should_trigger": true
+    },
+    {
+      "id": "ol_002",
+      "utterance": "Can you look up my order for Sarah?",
+      "expected_tool": "order_lookup",
+      "expected_query_type": "by_name",
+      "should_trigger": true
+    },
+    {
+      "id": "ol_003",
+      "utterance": "What flavours of croissant do you have?",
+      "expected_tool": null,
+      "should_trigger": false
+    },
+    {
+      "id": "ol_004",
+      "utterance": "Track order XYZ789",
+      "expected_tool": "order_lookup",
+      "expected_query_type": "by_order_id",
+      "expected_value": "XYZ789",
+      "should_trigger": true
+    }
+  ]
+}

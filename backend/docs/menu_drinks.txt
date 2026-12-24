@@ -1,0 +1,13 @@
+Tres Bakery Drinks Menu
+
+Coffee - $3.00
+Freshly brewed drip coffee made from single-origin beans. Available black or with milk.
+
+Latte - $4.50
+Double espresso with steamed milk and light foam. Available in regular or large size.
+
+Hot Chocolate - $4.00
+Rich, creamy hot chocolate made with real cocoa. Topped with whipped cream on request.
+
+All drinks are made to order. We use locally roasted coffee beans sourced from a nearby roaster.
+Oat milk and almond milk are available as substitutes for an additional $0.50.

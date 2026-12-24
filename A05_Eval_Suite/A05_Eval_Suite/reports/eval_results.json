@@ -1,0 +1,55 @@
+{
+  "timestamp": "2026-05-04 22:28:34",
+  "chatbot_url": "http://localhost:8000",
+  "hardware": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "ram_gb": 16.8,
+    "cpu_cores": 12
+  },
+  "suites": [
+    {
+      "file": "C:\\Users\\arees\\Downloads\\Assignment 4\\Assignment 3\\Assignment 3\\A03\\A05_Eval_Suite\\A05_Eval_Suite\\tests\\test_crm_tool.py",
+      "exit": 0,
+      "duration": 2.1,
+      "passed": 17,
+      "failed": 0,
+      "skipped": 0,
+      "total": 17
+    },
+    {
+      "file": "C:\\Users\\arees\\Downloads\\Assignment 4\\Assignment 3\\Assignment 3\\A03\\A05_Eval_Suite\\A05_Eval_Suite\\tests\\test_calculator_tool.py",
+      "exit": 0,
+      "duration": 0.7,
+      "passed": 17,
+      "failed": 0,
+      "skipped": 0,
+      "total": 17
+    },
+    {
+      "file": "C:\\Users\\arees\\Downloads\\Assignment 4\\Assignment 3\\Assignment 3\\A03\\A05_Eval_Suite\\A05_Eval_Suite\\tests\\test_other_tools.py",
+      "exit": 0,
+      "duration": 1.4,
+      "passed": 25,
+      "failed": 0,
+      "skipped": 0,
+      "total": 25
+    },
+    {
+      "file": "C:\\Users\\arees\\Downloads\\Assignment 4\\Assignment 3\\Assignment 3\\A03\\A05_Eval_Suite\\A05_Eval_Suite\\tests\\test_rag_component.py",
+      "exit": 0,
+      "duration": 24.8,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 10,
+      "total": 10
+    }
+  ],
+  "summary": {
+    "total_passed": 59,
+    "total_failed": 0,
+    "total_skipped": 10,
+    "total_tests": 69
+  }
+}

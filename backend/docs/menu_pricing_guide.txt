@@ -1,0 +1,29 @@
+Tres Bakery Pricing Guide
+
+INDIVIDUAL ITEMS
+Butter Croissant: $3.50
+Almond Croissant: $4.50
+Cinnamon Roll: $4.00
+Danish: $4.00
+Pain au Chocolat: $4.50
+Vanilla Cupcake: $3.50
+Chocolate Cupcake: $3.50
+Strawberry Cupcake: $4.00
+Coffee: $3.00
+Latte: $4.50
+Hot Chocolate: $4.00
+
+MULTI-PACKS (savings vs individual)
+Cupcake 6-pack: $19.00 (saves $2)
+Cupcake 12-pack: $35.00 (saves $7)
+
+CAKES
+Chocolate: $28 | Vanilla: $26 | Red Velvet: $30
+Custom: from $45 | Wedding: from $150
+
+DELIVERY
+Flat fee: $5.00 for orders within 10km
+Minimum order for delivery: $25.00
+
+ALTERNATIVE MILK SURCHARGE
+Oat milk or almond milk: +$0.50

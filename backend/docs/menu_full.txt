@@ -1,0 +1,30 @@
+Tres Bakery Full Menu
+
+CAKES
+- Chocolate Cake: $28
+- Vanilla Cake: $26
+- Red Velvet Cake: $30
+- Custom Cake: from $45 (48hr notice required)
+- Wedding Cake: from $150 (1 week notice required)
+
+PASTRIES
+- Butter Croissant: $3.50
+- Almond Croissant: $4.50
+- Cinnamon Roll: $4.00
+- Danish: $4.00
+- Pain au Chocolat: $4.50
+
+CUPCAKES
+- Vanilla: $3.50
+- Chocolate: $3.50
+- Strawberry: $4.00
+- 6-pack: $19.00
+- 12-pack: $35.00
+
+DRINKS
+- Coffee: $3.00
+- Latte: $4.50
+- Hot Chocolate: $4.00
+
+All prices inclusive of tax. Menu subject to seasonal changes.
+Contact: (555) 214-8830 | hello@tresbakery.com
